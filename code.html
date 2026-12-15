@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cafe</title>
+
+    <!-- Bootstrapの読み込み -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #ffffff;
+        }
+
+        .main-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .title {
+            color: #795548;
+        }
+
+        .menu-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* 動画のスタイル調整 */
+        .cafe-video {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            background-color: #000;
+        }
+
+        /* 音声プレイヤー枠の装飾 */
+        .audio-box {
+            background-color: #fdfaf8;
+            border: 1px solid #d7ccc8;
+        }
+
+        footer {
+            background-color: #795548;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #795548;">
+        <div class="container">
+            <a class="navbar-brand" href="#">My Cafe</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">お店紹介</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#media">動画・BGM</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">メニュー</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#info">店舗情報</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- メイン画像 -->
+    <div class="container mt-4">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1200"
+            class="main-image rounded" alt="カフェの店内">
+    </div>
+
+    <!-- お店紹介（GIFアニメーション追加） -->
+    <div class="container mt-5" id="about">
+        <h2 class="title">お店紹介</h2>
+        <hr>
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <p>
+                    My Cafeは、ゆっくりと落ち着いた時間を過ごせるカフェです。
+                    おいしいコーヒーや手作りスイーツを用意しています。
+                    友人とのおしゃべりや、一人での休憩など、
+                    さまざまな場面で気軽に利用できます。
+                </p>
+            </div>
+            <div class="col-md-4 text-center">
+                <!-- GIFアニメーション：通常のimgタグでそのまま再生されます -->
+                <img src="coffee2.gif"
+                    alt="アニメーションサンプル" class="img-fluid rounded shadow-sm" style="max-height: 150px;">
+                <p class="text-muted small mt-1 mb-0"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 動画・店内BGMセクション（新規追加） -->
+    <div class="container mt-5" id="media">
+        <h2 class="title">店内の雰囲気（動画・BGM）</h2>
+        <hr>
+        <div class="row g-4">
+            <!-- 動画プレイヤー -->
+            <div class="col-lg-7">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title title">紹介ムービー</h5>
+                        <p class="card-text small text-muted">
+                            コーヒーを淹れる様子や店内の空気感をご覧ください。
+                        </p>
+                        <!-- controlsで再生ボタン等を表示、posterで再生前のサムネイルを指定 -->
+                        <video class="cafe-video rounded" controls muted playsinline
+                            poster="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800">
+                            <source src="209424_medium.mp4" type="video/mp4">
+                            お使いのブラウザは動画タグに対応していません。
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 音声プレイヤー -->
+            <div class="col-lg-5">
+                <div class="card h-100 audio-box">
+                    <div class="card-body d-flex flex-column justify-content-center">
+                        <source src="kumipantsu-blue-velvet-swing-237035.mp3" type="video/mp4">
+                        <h5 class="card-title title">店内BGMサンプル</h5>
+                        <p class="card-text">
+                            お店で流れているリラックスできる音楽をご自宅でもお楽しみいただけます。再生ボタンを押してお聴きください。
+                        </p>
